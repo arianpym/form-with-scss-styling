@@ -1,0 +1,127 @@
+$body-input-bg:#f0f3f2;
+$white-color:#fff;
+$gray-color: #c9c9c999;
+$blue-color:#44abff;
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+    color: #333;
+    text-decoration: none;
+}
+
+body {
+    background-color: $body-input-bg;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: $white-color;
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    .title {
+        h4 {
+            font: {
+                size: 24px;
+                weight:600;
+            }
+        }
+        div {
+            margin-top: 8px;
+            a {
+                color: $blue-color;
+                font-size: 14px;
+            }
+        }
+    }
+    .input-group {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        input {
+            height: 40px;
+            padding: 10px 20px;
+            border: none;
+            outline: none;
+            border-radius: 20px;
+        }
+        input:not(input[type="button"]) {
+            width: 100%;
+            background-color: $body-input-bg;
+            font-size: 14px;
+        }
+       
+        .sign-in {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            .forgot-pass {
+                color: $blue-color;
+                font-size: 14px;
+            }
+            input[type="button"] {
+                background-color: $blue-color;
+                color: $white-color;
+                border: 1px solid transparent;
+                cursor: pointer;
+                &:hover {
+                    border: 1px solid $blue-color;
+                    color: $blue-color;
+                    background-color: $white-color;
+                }
+        }
+        }
+    }
+    .social-media-sign-group {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        .or {
+            font-weight: bold;
+            text-align: center;
+            position: relative;
+            &::after,
+            &::before {
+                content: '';
+                background-color: $gray-color;
+                height: 2px;
+                width:150px ;
+                position: absolute;
+                top: 7px;
+            }
+            &::after {
+                left: 30px;
+            }
+            &::before {
+                right: 30px;
+            }
+        }
+        .social-sign {
+            width: 100%;
+            height: 40px;
+            padding: 10px 20px;
+            border: 2px solid $gray-color;
+            border-radius: 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: border-color 300ms;
+                &:hover {
+                    border-color: #c4c4c4;
+                }
+        }
+    }
+}

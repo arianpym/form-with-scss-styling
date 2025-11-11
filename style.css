@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+  color: #333;
+  text-decoration: none;
+}
+
+body {
+  background-color: #f0f3f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #fff;
+  width: 400px;
+  height: auto;
+  border-radius: 10px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+}
+.container .title h4 {
+  font-size: 24px;
+  font-weight: 600;
+}
+.container .title div {
+  margin-top: 8px;
+}
+.container .title div a {
+  color: #44abff;
+  font-size: 14px;
+}
+.container .input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.container .input-group input {
+  height: 40px;
+  padding: 10px 20px;
+  border: none;
+  outline: none;
+  border-radius: 20px;
+}
+.container .input-group input:not(input[type=button]) {
+  width: 100%;
+  background-color: #f0f3f2;
+  font-size: 14px;
+}
+.container .input-group .sign-in {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container .input-group .sign-in .forgot-pass {
+  color: #44abff;
+  font-size: 14px;
+}
+.container .input-group .sign-in input[type=button] {
+  background-color: #44abff;
+  color: #fff;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.container .input-group .sign-in input[type=button]:hover {
+  border: 1px solid #44abff;
+  color: #44abff;
+  background-color: #fff;
+}
+.container .social-media-sign-group {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.container .social-media-sign-group .or {
+  font-weight: bold;
+  text-align: center;
+  position: relative;
+}
+.container .social-media-sign-group .or::after, .container .social-media-sign-group .or::before {
+  content: "";
+  background-color: rgba(201, 201, 201, 0.6);
+  height: 2px;
+  width: 150px;
+  position: absolute;
+  top: 7px;
+}
+.container .social-media-sign-group .or::after {
+  left: 30px;
+}
+.container .social-media-sign-group .or::before {
+  right: 30px;
+}
+.container .social-media-sign-group .social-sign {
+  width: 100%;
+  height: 40px;
+  padding: 10px 20px;
+  border: 2px solid rgba(201, 201, 201, 0.6);
+  border-radius: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 300ms;
+}
+.container .social-media-sign-group .social-sign:hover {
+  border-color: #c4c4c4;
+}/*# sourceMappingURL=style.css.map */
